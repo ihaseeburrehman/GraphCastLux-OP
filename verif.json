@@ -1,0 +1,98 @@
+{
+ "Luxembourg": {
+  "station": "Steinsel",
+  "sid": "021",
+  "height": 247,
+  "dist": "8",
+  "hours": 72,
+  "img": "img/verif_Luxembourg.png",
+  "ver": "202612051235",
+  "lines": [
+   [
+    "Temperature",
+    "typical miss: <b>GraphCast 0.4\u00b0</b> \u00b7 DWD ICON 0.6\u00b0 \u00b7 M\u00e9t\u00e9o-France AROME/ARPEGE 0.9\u00b0 (too cold)"
+   ],
+   [
+    "Rain",
+    "measured 6.7 mm \u00b7 forecast: GraphCast 5.3 \u00b7 DWD ICON 4.7 \u00b7 <b>M\u00e9t\u00e9o-France AROME/ARPEGE 6.2</b> mm"
+   ],
+   [
+    "Wind",
+    "not measured at this station"
+   ]
+  ],
+  "note": "Blue: measured. Lines: forecasts as published at the time (12\u201312 h ahead). Best in bold. Temperature adjusted to station height, wind to 2 m. Last measurement Sat 13:00."
+ },
+ "Esch-sur-Alzette": {
+  "station": "Oberkorn",
+  "sid": "005",
+  "height": 378,
+  "dist": "6",
+  "hours": 72,
+  "img": "img/verif_Esch-sur-Alzette.png",
+  "ver": "202612051235",
+  "lines": [
+   [
+    "Temperature",
+    "typical miss: <b>GraphCast 0.3\u00b0</b> \u00b7 DWD ICON 0.6\u00b0 \u00b7 M\u00e9t\u00e9o-France AROME/ARPEGE 0.6\u00b0"
+   ],
+   [
+    "Rain",
+    "measured 4.6 mm \u00b7 forecast: GraphCast 5.4 \u00b7 DWD ICON 4.0 \u00b7 <b>M\u00e9t\u00e9o-France AROME/ARPEGE 4.9</b> mm"
+   ],
+   [
+    "Wind",
+    "measured 1 km/h \u00b7 forecast: GraphCast 5 \u00b7 DWD ICON 4 \u00b7 <b>M\u00e9t\u00e9o-France AROME/ARPEGE 4</b> km/h"
+   ]
+  ],
+  "note": "Blue: measured. Lines: forecasts as published at the time (12\u201312 h ahead). Best in bold. Temperature adjusted to station height, wind to 2 m. Last measurement Sat 13:00."
+ },
+ "Diekirch": {
+  "station": "Bettendorf",
+  "sid": "036",
+  "height": 187,
+  "dist": "4",
+  "hours": 72,
+  "img": "img/verif_Diekirch.png",
+  "ver": "202612051235",
+  "lines": [
+   [
+    "Temperature",
+    "typical miss: <b>GraphCast 0.6\u00b0</b> \u00b7 DWD ICON 0.6\u00b0 \u00b7 M\u00e9t\u00e9o-France AROME/ARPEGE 1.2\u00b0 (too cold)"
+   ],
+   [
+    "Rain",
+    "measured 5.3 mm \u00b7 forecast: <b>GraphCast 5.2</b> \u00b7 DWD ICON 4.5 \u00b7 M\u00e9t\u00e9o-France AROME/ARPEGE 7.1 mm"
+   ],
+   [
+    "Wind",
+    "measured 2 km/h \u00b7 forecast: GraphCast 5 \u00b7 DWD ICON 4 \u00b7 <b>M\u00e9t\u00e9o-France AROME/ARPEGE 2</b> km/h"
+   ]
+  ],
+  "note": "Blue: measured. Lines: forecasts as published at the time (12\u201312 h ahead). Best in bold. Temperature adjusted to station height, wind to 2 m. Last measurement Sat 13:00."
+ },
+ "Grevenmacher": {
+  "station": "Grevenmacher",
+  "sid": "012",
+  "height": 190,
+  "dist": "0",
+  "hours": 72,
+  "img": "img/verif_Grevenmacher.png",
+  "ver": "202612051235",
+  "lines": [
+   [
+    "Temperature",
+    "typical miss: <b>GraphCast 0.5\u00b0</b> \u00b7 DWD ICON 0.7\u00b0 \u00b7 M\u00e9t\u00e9o-France AROME/ARPEGE 1.5\u00b0 (too cold)"
+   ],
+   [
+    "Rain",
+    "measured 4.3 mm \u00b7 forecast: <b>GraphCast 5.5</b> \u00b7 DWD ICON 2.8 \u00b7 M\u00e9t\u00e9o-France AROME/ARPEGE 6.5 mm"
+   ],
+   [
+    "Wind",
+    "measured 2 km/h \u00b7 forecast: GraphCast 4 \u00b7 DWD ICON 2 \u00b7 <b>M\u00e9t\u00e9o-France AROME/ARPEGE 2</b> km/h"
+   ]
+  ],
+  "note": "Blue: measured. Lines: forecasts as published at the time (12\u201312 h ahead). Best in bold. Temperature adjusted to station height, wind to 2 m. Last measurement Sat 13:00."
+ }
+}
